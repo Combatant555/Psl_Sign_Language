@@ -1,0 +1,9 @@
+flask
+opencv-python
+mediapipe
+tensorflow
+numpy
+pyttsx3
+gunicorn
+pandas
+scikit-learn
